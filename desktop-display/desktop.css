@@ -1,0 +1,74 @@
+:root {
+  --cyan: hsl(171, 66%, 44%);
+  --blue: hsl(233, 100%, 69%);
+  --dark: hsl(229, 31%, 21%);
+  --gray: hsl(229, 8%, 60%);
+}
+
+body {
+  font-family: 'Bai Jamjuree', sans-serif;
+  margin: 0;
+  background: hsl(0, 0%, 98%);
+  text-align: center;
+  color: var(--gray);
+}
+
+h1,h2,h3 { color: var(--dark); }
+
+.container { padding: 4rem 0; }
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  margin: 0.5rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.btn-ios { background: var(--cyan); }
+.btn-mac { background: var(--blue); }
+
+.features-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4rem auto;
+  max-width: 1100px;
+}
+.mac-img img { max-width: 100%; }
+.features { text-align: left; margin-left: 4rem; }
+.features div { margin-bottom: 2rem; }
+
+.access img { max-width: 70%; margin: 3rem auto; display: block; }
+
+.tools {
+  display: flex;
+  justify-content: space-around;
+  margin: 4rem auto;
+  max-width: 1100px;
+}
+.tools div { width: 30%; }
+
+.brands {
+  display: flex;
+  justify-content: space-around;
+  margin: 5rem auto;
+  max-width: 1000px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: hsl(0, 0%, 95%);
+  padding: 2rem 5%;
+}
+footer ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+}
+footer a { text-decoration: none; color: var(--dark); }
+.socials a { margin-left: 1rem; }
